@@ -1,4 +1,4 @@
- 🎓 BCA Mini Projects
+## 🎓 BCA Mini Projects
 
 Welcome to my **BCA Mini Projects Repository!**
 
